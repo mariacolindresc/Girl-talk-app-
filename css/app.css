@@ -1,0 +1,123 @@
+
+
+/* Navbar */
+.navbar {
+background-color: #ff5a7a;
+color: #fff;
+}
+
+.navbar .title {
+font-weight: bold;
+}
+
+/* Side Panel */
+.panel {
+background-color: #ffffff;
+}
+
+.panel .list a {
+color: #333;
+font-weight: 500;
+}
+
+/* Swiper */
+.swiper-container {
+height: 180px;
+margin-bottom: 20px;
+}
+
+.swiper-slide {
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 20px;
+background-color: #ffccd5;
+border-radius: 10px;
+}
+
+/* Cards */
+.card {
+margin: 15px;
+border-radius: 12px;
+}
+
+.card-content {
+font-size: 15px;
+}
+
+/* Botones */
+.button-fill {
+background-color: #ff5a7a;
+}
+
+.button {
+margin: 10px 15px;
+}
+
+/* Login */
+.text-align-center {
+margin-top: 40px;
+color: #ff5a7a;
+}
+
+/* ListView */
+.list ul li {
+border-bottom: 1px solid #e0e0e0;
+}
+
+/* Accordion */
+.accordion-item-toggle {
+font-weight: bold;
+color: #ff5a7a;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+.page-content {
+max-width: 700px;
+margin: auto;
+}
+}
+
+body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #ff5a7a;
+  color: white;
+}
+
+.card {
+  margin: 16px;
+  border-radius: 12px;
+}
+
+.button-fill {
+  background: #ff5a7a;
+}
+
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.card img {
+  border-radius: 8px 8px 0 0;
+}
+
+.card h3 {
+  color: #e91e63;
+  margin-bottom: 6px;
+}
